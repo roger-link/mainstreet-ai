@@ -1,0 +1,302 @@
+[
+  {
+    "id": "hubspot-ai",
+    "name": "HubSpot AI",
+    "tagline": "AI-powered CRM, marketing, and content assistant",
+    "description": "Built-in AI across HubSpot's CRM, marketing, and content tools — generates emails, blog drafts, and summarizes customer conversations.",
+    "url": "https://www.hubspot.com/artificial-intelligence",
+    "category": "sales",
+    "pricing": "Freemium",
+    "featured": true
+  },
+  {
+    "id": "jasper",
+    "name": "Jasper",
+    "tagline": "AI writing assistant for marketing content",
+    "description": "Generates on-brand marketing copy — ads, landing pages, and social posts — trained on your company's voice and style guide.",
+    "url": "https://www.jasper.ai",
+    "category": "marketing",
+    "pricing": "Paid",
+    "featured": true
+  },
+  {
+    "id": "copyai",
+    "name": "Copy.ai",
+    "tagline": "AI copywriting and go-to-market workflows",
+    "description": "Turns a product brief into ad copy, email sequences, and social captions in minutes, with workflow automation for GTM teams.",
+    "url": "https://www.copy.ai",
+    "category": "marketing",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "id": "canva-magic",
+    "name": "Canva Magic Studio",
+    "tagline": "AI design tools inside Canva",
+    "description": "Generates graphics, resizes campaigns across formats, and removes backgrounds — no design skills required.",
+    "url": "https://www.canva.com/magic-studio",
+    "category": "marketing",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "id": "surfer-seo",
+    "name": "Surfer SEO",
+    "tagline": "AI-guided SEO content optimization",
+    "description": "Scores and rewrites web pages against what's actually ranking, so a small team can compete for search traffic without an SEO hire.",
+    "url": "https://surferseo.com",
+    "category": "marketing",
+    "pricing": "Paid",
+    "featured": false
+  },
+  {
+    "id": "apollo-io",
+    "name": "Apollo.io",
+    "tagline": "AI sales prospecting and outreach",
+    "description": "Finds verified leads and drafts personalized outreach sequences, built for small sales teams without a dedicated SDR.",
+    "url": "https://www.apollo.io",
+    "category": "sales",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "id": "clay",
+    "name": "Clay",
+    "tagline": "AI-enriched lead lists and outreach",
+    "description": "Pulls and enriches prospect data from dozens of sources, then drafts personalized first-touch messages at scale.",
+    "url": "https://www.clay.com",
+    "category": "sales",
+    "pricing": "Paid",
+    "featured": false
+  },
+  {
+    "id": "pipedrive-ai",
+    "name": "Pipedrive AI Assistant",
+    "tagline": "AI sales coaching inside a simple CRM",
+    "description": "Flags deals at risk, suggests next actions, and summarizes call notes inside a CRM built for small sales teams.",
+    "url": "https://www.pipedrive.com",
+    "category": "sales",
+    "pricing": "Paid",
+    "featured": false
+  },
+  {
+    "id": "intercom-fin",
+    "name": "Intercom Fin",
+    "tagline": "AI customer support agent",
+    "description": "Answers customer questions instantly from your help docs, escalating to a human only when it can't resolve the issue.",
+    "url": "https://www.intercom.com/fin",
+    "category": "support",
+    "pricing": "Paid",
+    "featured": true
+  },
+  {
+    "id": "zendesk-ai",
+    "name": "Zendesk AI",
+    "tagline": "AI-assisted ticketing and support",
+    "description": "Triages, summarizes, and drafts replies to support tickets, and deflects repetitive questions before they reach a human agent.",
+    "url": "https://www.zendesk.com/service/ai",
+    "category": "support",
+    "pricing": "Paid",
+    "featured": false
+  },
+  {
+    "id": "tidio",
+    "name": "Tidio",
+    "tagline": "AI live chat and chatbot for small sites",
+    "description": "Adds an AI chatbot to a website in minutes to answer common customer questions and capture leads around the clock.",
+    "url": "https://www.tidio.com",
+    "category": "support",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "id": "freshdesk-freddy",
+    "name": "Freshdesk Freddy AI",
+    "tagline": "AI copilot for support teams",
+    "description": "Suggests replies, summarizes long ticket threads, and automates routine support workflows for small support teams.",
+    "url": "https://www.freshworks.com/freshdesk/freddy",
+    "category": "support",
+    "pricing": "Paid",
+    "featured": false
+  },
+  {
+    "id": "zapier-ai",
+    "name": "Zapier AI",
+    "tagline": "AI-built automations between your apps",
+    "description": "Describe a workflow in plain English and it builds the automation between your tools — no code required.",
+    "url": "https://zapier.com/ai",
+    "category": "ops",
+    "pricing": "Freemium",
+    "featured": true
+  },
+  {
+    "id": "make",
+    "name": "Make",
+    "tagline": "Visual automation with AI-assisted scenarios",
+    "description": "A visual workflow builder for connecting apps and automating back-office processes, with AI helping design the scenario.",
+    "url": "https://www.make.com",
+    "category": "ops",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "id": "notion-ai",
+    "name": "Notion AI",
+    "tagline": "AI writing and search inside your workspace",
+    "description": "Drafts docs, summarizes meeting notes, and answers questions across your team's existing Notion workspace.",
+    "url": "https://www.notion.so/product/ai",
+    "category": "ops",
+    "pricing": "Paid",
+    "featured": false
+  },
+  {
+    "id": "motion",
+    "name": "Motion",
+    "tagline": "AI daily planner and scheduler",
+    "description": "Automatically builds your team's daily schedule around deadlines and priorities, replanning as things change.",
+    "url": "https://www.usemotion.com",
+    "category": "ops",
+    "pricing": "Paid",
+    "featured": false
+  },
+  {
+    "id": "quickbooks-ai",
+    "name": "QuickBooks AI",
+    "tagline": "AI bookkeeping insights",
+    "description": "Categorizes transactions, flags anomalies, and surfaces cash-flow insights inside the bookkeeping software most small businesses already use.",
+    "url": "https://quickbooks.intuit.com",
+    "category": "finance",
+    "pricing": "Paid",
+    "featured": false
+  },
+  {
+    "id": "ramp",
+    "name": "Ramp",
+    "tagline": "AI-powered corporate cards and spend control",
+    "description": "Flags wasteful spend, automates expense reports, and negotiates vendor bills using AI trained on business spending patterns.",
+    "url": "https://ramp.com",
+    "category": "finance",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "id": "bill-com",
+    "name": "Bill.com",
+    "tagline": "AI-assisted accounts payable and receivable",
+    "description": "Automates invoice capture, approval routing, and payment scheduling, cutting the manual work out of small-business bookkeeping.",
+    "url": "https://www.bill.com",
+    "category": "finance",
+    "pricing": "Paid",
+    "featured": false
+  },
+  {
+    "id": "lattice-ai",
+    "name": "Lattice AI",
+    "tagline": "AI performance review assistant",
+    "description": "Drafts performance review summaries from ongoing feedback so managers spend less time writing and more time coaching.",
+    "url": "https://lattice.com",
+    "category": "hr",
+    "pricing": "Paid",
+    "featured": false
+  },
+  {
+    "id": "workable-ai",
+    "name": "Workable AI Recruiter",
+    "tagline": "AI candidate sourcing and screening",
+    "description": "Sources and ranks job candidates automatically, drafting outreach messages so a small team can hire without a recruiter.",
+    "url": "https://www.workable.com",
+    "category": "hr",
+    "pricing": "Paid",
+    "featured": false
+  },
+  {
+    "id": "bamboohr",
+    "name": "BambooHR",
+    "tagline": "AI-assisted HR platform for small teams",
+    "description": "Handles onboarding, PTO, and HR admin with AI-assisted workflows built for companies too small for a dedicated HR department.",
+    "url": "https://www.bamboohr.com",
+    "category": "hr",
+    "pricing": "Paid",
+    "featured": false
+  },
+  {
+    "id": "descript",
+    "name": "Descript",
+    "tagline": "AI video and podcast editing",
+    "description": "Edits video and audio by editing a text transcript — including removing filler words and cloning your voice for quick fixes.",
+    "url": "https://www.descript.com",
+    "category": "content",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "id": "synthesia",
+    "name": "Synthesia",
+    "tagline": "AI avatar video generation",
+    "description": "Turns a script into a talking-avatar video in minutes — no camera, actor, or studio needed for training or marketing videos.",
+    "url": "https://www.synthesia.io",
+    "category": "content",
+    "pricing": "Paid",
+    "featured": true
+  },
+  {
+    "id": "elevenlabs",
+    "name": "ElevenLabs",
+    "tagline": "AI voice generation and cloning",
+    "description": "Generates realistic voiceovers in dozens of languages for ads, IVR systems, and product videos.",
+    "url": "https://elevenlabs.io",
+    "category": "content",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "id": "adobe-firefly",
+    "name": "Adobe Firefly",
+    "tagline": "AI image generation for commercial use",
+    "description": "Generates and edits images trained for commercial safety, integrated directly into Photoshop and Express.",
+    "url": "https://www.adobe.com/products/firefly.html",
+    "category": "content",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "id": "buffer-ai",
+    "name": "Buffer AI Assistant",
+    "tagline": "AI social media captions and scheduling",
+    "description": "Drafts on-brand social captions and suggests optimal posting times for small teams managing their own social accounts.",
+    "url": "https://buffer.com",
+    "category": "marketing",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "id": "gamma",
+    "name": "Gamma",
+    "tagline": "AI-generated presentations and decks",
+    "description": "Turns a topic or outline into a polished slide deck or one-pager in minutes, without touching a slide template.",
+    "url": "https://gamma.app",
+    "category": "ops",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "id": "otter-ai",
+    "name": "Otter.ai",
+    "tagline": "AI meeting notes and transcription",
+    "description": "Joins your calls to transcribe, summarize, and extract action items automatically, so nobody has to take notes.",
+    "url": "https://otter.ai",
+    "category": "ops",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "id": "grammarly-business",
+    "name": "Grammarly Business",
+    "tagline": "AI writing quality and tone control",
+    "description": "Checks grammar, clarity, and tone across every email and doc your team writes, with brand style guides built in.",
+    "url": "https://www.grammarly.com/business",
+    "category": "marketing",
+    "pricing": "Paid",
+    "featured": false
+  }
+]

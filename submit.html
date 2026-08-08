@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Submit a tool — MainStreet AI</title>
+<meta name="description" content="Submit your AI tool to the MainStreet AI directory. Free basic listings, with featured placement available.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%2312203a%22/><text x=%2250%22 y=%2266%22 font-size=%2255%22 fill=%22%23e8823c%22 text-anchor=%22middle%22 font-family=%22Georgia,serif%22>M</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a href="index.html" class="brand"><span class="mark">M</span> MainStreet AI</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <div class="nav-links" id="nav-links">
+      <a href="index.html#directory">Directory</a>
+      <a href="about.html">About</a>
+      <a href="advertise.html">Advertise</a>
+      <a href="submit.html" class="btn btn-primary btn-small">Submit a tool</a>
+    </div>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot"></span> Free listings, always</span>
+    <h1>Get your tool listed</h1>
+    <p>Every submission is reviewed by a human before it goes live. Basic listings are free — want top placement instead? See <a href="advertise.html">featured placements</a>.</p>
+  </div>
+</header>
+
+<section class="section">
+  <div class="wrap">
+    <form class="form-card" id="submit-form" action="https://formspree.io/f/your-form-id" method="POST">
+      <div class="field">
+        <label for="tool-name">Tool name</label>
+        <input type="text" id="tool-name" name="tool_name" required placeholder="e.g. Acme AI">
+      </div>
+      <div class="field">
+        <label for="tool-url">Website</label>
+        <input type="url" id="tool-url" name="tool_url" required placeholder="https://">
+      </div>
+      <div class="field">
+        <label for="tool-category">Category</label>
+        <select id="tool-category" name="category" required>
+          <option value="">Select a category</option>
+          <option value="marketing">Marketing</option>
+          <option value="sales">Sales</option>
+          <option value="support">Support</option>
+          <option value="ops">Operations</option>
+          <option value="finance">Finance</option>
+          <option value="hr">HR</option>
+          <option value="content">Content & Media</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="tool-tagline">One-line tagline</label>
+        <input type="text" id="tool-tagline" name="tagline" required maxlength="80" placeholder="What does it do, in one line?">
+      </div>
+      <div class="field">
+        <label for="tool-desc">Description</label>
+        <textarea id="tool-desc" name="description" required placeholder="2-3 sentences on what it does and who it's for."></textarea>
+      </div>
+      <div class="field">
+        <label for="submitter-email">Your email</label>
+        <input type="email" id="submitter-email" name="email" required placeholder="you@company.com">
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%;">Submit for review</button>
+      <p class="form-note">We review submissions within a few business days. No spam, no obligation — free listings stay free.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-bottom">
+      <span>© 2026 MainStreet AI.</span>
+      <span><a href="index.html">Back to directory →</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/nav.js"></script>
+</body>
+</html>
