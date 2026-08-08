@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://roger-link.github.io/mainstreet-ai/sitemap.xml
+Sitemap: https://rogerlink.com/mainstreet-ai/sitemap.xml
