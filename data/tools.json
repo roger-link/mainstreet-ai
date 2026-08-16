@@ -298,5 +298,15 @@
     "category": "marketing",
     "pricing": "Paid",
     "featured": false
+  },
+  {
+    "id": "ideahunter",
+    "name": "IdeaHunter",
+    "tagline": "Demand-backed startup idea research",
+    "description": "Research app and micro-SaaS ideas from public market signals, buyer pain, MVP scope, validation steps, and monetization paths before you build.",
+    "url": "https://ideahunter.today",
+    "category": "ops",
+    "pricing": "Freemium",
+    "featured": false
   }
 ]
